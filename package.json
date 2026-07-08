@@ -34,7 +34,7 @@
     "@shopify/polaris": "^13.9.5",
     "@shopify/shopify-app-react-router": "^1.1.0",
     "@shopify/shopify-app-session-storage-prisma": "^9.0.0",
-    "isbot": "^5.1.31",
+    "isbot": "^5.1.44",
     "json2csv": "^6.0.0-alpha.2",
     "nodemailer": "^9.0.1",
     "pdf-parse": "^2.4.5",
@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@shopify/api-codegen-preset": "^1.2.0",
-    "@shopify/polaris-types": "1.0.1",
+    "@shopify/polaris-types": "1.0.7",
     "@types/eslint": "^9.6.1",
     "@types/node": "^22.18.8",
     "@types/react": "^18.3.25",
